@@ -2,7 +2,7 @@
 
 **One Earth. Every Sense. Everyone.**
 
-Team **BoboMimi** (Chia Yuen Kai, Jacy Chiong) · NASA Space Apps Challenge 2026 · Challenge: *The Earth Information Jukebox* · Local Event: Bintulu, Malaysia.
+Team **BoboMimi** (Chia_0u0, Jacy Chiong) · NASA Space Apps Challenge 2026 · Challenge: *The Earth Information Jukebox* · Local Event: Bintulu, Malaysia.
 
 TerraJuke lets people of any ability discover a NASA Earth Information Center (EIC) visualization through live-generated sound, synchronized visual feedback, text descriptions, keyboard and screen-reader access, and optional tactile feedback where supported.
 
